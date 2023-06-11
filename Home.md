@@ -15,6 +15,7 @@ The Game does not require any user registration. The Game does not require the u
 The Game is created using the software Unity Engine.
 The developer itself does not collect or upload any information to a server. 
 However, the Game uses the following packages, which collect certain types of user data as specified below:
+
 •	Unity Ads
       o	[Link to Unity Ads data safety declaration](https://docs.unity.com/ads/en/manual/GoogleDataSafety)
 
