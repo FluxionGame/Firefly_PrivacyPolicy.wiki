@@ -26,7 +26,7 @@ However, the Game uses the following packages, which collect certain types of us
 
 •	Unity Analytics
 
-      o	 [Link to Unity Analyics data safety declaration](https://docs.unity.com/analytics/en/manual/GoogleDataSafety)	
+      o	 [Link to Unity Analyics data safety declaration](https://docs.unity.com/analytics/en/manual/GoogleDataSafety)
 
 The game does not collect any aditional data than stated 
 The game may contain links to other web services, which do not belong to the developer, thus the developer is not responsible for the data safety of those services.
