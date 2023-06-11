@@ -20,6 +20,7 @@ However, the Game uses the following packages, which collect certain types of us
 
 •	Unity Legacy Analytics
       o	[Link to Unity Legacy Analytics data safety declaration](https://docs.unity3d.com/2022.2/Documentation/Manual/UnityAnalyticsGoogleDataSafety.html)
+
 •	Unity Analytics
       o	[Link to Unity Analyics data safety declaration](https://docs.unity.com/analytics/en/manual/GoogleDataSafety)	
 
