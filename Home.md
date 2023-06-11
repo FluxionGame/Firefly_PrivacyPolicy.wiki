@@ -16,17 +16,14 @@ The Game is created using the software Unity Engine.
 The developer itself does not collect or upload any information to a server. 
 However, the Game uses the following packages, which collect certain types of user data as specified below:
 
-•	Unity Ads
+	Unity Ads
+	[Link to Unity Ads data safety declaration](https://docs.unity.com/ads/en/manual/GoogleDataSafety)
 
-      o	 [Link to Unity Ads privacy policy declaration](https://docs.unity.com/ads/en/manual/GoogleDataSafety)
+	Unity Legacy Analytics
+	[Link to Unity Legacy Analytics data safety declaration](https://docs.unity3d.com/2022.2/Documentation/Manual/UnityAnalyticsGoogleDataSafety.html)
+	Unity Analytics
+	[Link to Unity Analyics data safety declaration](https://docs.unity.com/analytics/en/manual/GoogleDataSafety)
 
-•	Unity Legacy Analytics
-
-      o  [Link to Unity Legacy Analytics data safety declaration](https://docs.unity3d.com/2022.2/Documentation/Manual/UnityAnalyticsGoogleDataSafety.html)
-
-•	Unity Analytics
-
-      o	 [Link to Unity Analyics data safety declaration](https://docs.unity.com/analytics/en/manual/GoogleDataSafety)
 
 The game does not collect any aditional data than stated 
 The game may contain links to other web services, which do not belong to the developer, thus the developer is not responsible for the data safety of those services.
