@@ -56,7 +56,7 @@ You are advised to review this Privacy Policy periodically for any changes, as c
 
 **Your Consent**
 
-By using the Game, you to the processing of your information.
+By using the Game, you agree to the processing of your information.
 
 **Game Progress Loss**
 
